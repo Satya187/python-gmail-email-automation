@@ -79,27 +79,23 @@ Update `config.py` with your authorized Gmail account and sending configuration.
 
 ### 6. Configure Recipients
 
-Update `recipients.csv`:
-
 ```csv
 email,name
-recipient1@example.com,User One
-recipient2@example.com,User Two
+sai.pasupuleti11@gmail.com,Chakri
+satyaveerubhotla7@gmail.com,Satya
 ```
 
 ### 7. Configure Email Content
 
-Update `subject.txt` and `body.txt`.
-
 Personalization example:
 
 ```text
-Hello {{name}},
+Respected User,
 
-This is an automated email sent using Python Gmail API.
+This is a system generated email. Please do not reply to this email.
 
 Regards,
-Automation Team
+Satya
 ```
 
 ## Execution
